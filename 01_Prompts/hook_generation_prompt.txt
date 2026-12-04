@@ -1,0 +1,13 @@
+Act as a UGC advertising creative strategist.
+
+Create 10 attention-grabbing UGC video hooks for boAt Airdopes 141 Gen 2 wireless earbuds, targeting college students and young professionals aged 18–25.
+
+Requirements:
+- Use varied approaches: relatable POV, problem-solution, curiosity, question, humour, gaming and lifestyle.
+- Keep each hook short enough to deliver in 2–3 seconds.
+- Make the language natural, conversational and suitable for Instagram Reels.
+- Do not invent product specifications or claim personal experience.
+- Label the creative approach used for each hook.
+- Recommend the three strongest hooks and explain briefly why they suit the audience.
+
+Campaign theme: "Your Day. Your Beats. Your boAt."
