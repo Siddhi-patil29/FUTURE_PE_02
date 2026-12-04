@@ -1,0 +1,22 @@
+Act as a professional UGC video scriptwriter.
+
+Create five 20–30 second Instagram Reel scripts for boAt Airdopes 141 Gen 2, targeting college students and young professionals aged 18–25.
+
+Use these selected creative directions:
+1. POV: Your earbuds die right when your favourite song starts!
+2. Still carrying a charger everywhere just for your earbuds?
+3. Online class, calls, music… can one pair handle it all?
+4. Imagine gaming without annoying audio interruptions.
+5. From morning lectures to evening playlists, here's what I use.
+
+For each script provide:
+- Hook (2–3 seconds)
+- Problem or relatable context
+- Product introduction
+- Natural dialogue
+- Scene-by-scene visual directions
+- On-screen text
+- Suggested background music
+- A concise call to action
+
+Keep the tone friendly, youthful and conversational, not like a traditional sales advertisement. Do not invent specifications, promise uninterrupted playback, claim lag-free gaming, or present fictional personal experiences as genuine testimonials. Treat all concepts as fictional creator scenarios. Flag any product feature that needs official verification.
